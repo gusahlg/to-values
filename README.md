@@ -2,6 +2,7 @@
 
 [![Crates.io](https://img.shields.io/crates/v/to-values.svg)](https://crates.io/crates/to-values)
 [![Documentation](https://docs.rs/to-values/badge.svg)](https://docs.rs/to-values)
+[![CI](https://github.com/gusahlg/to-values/actions/workflows/ci.yml/badge.svg)](https://github.com/gusahlg/to-values/actions/workflows/ci.yml)
 [![License](https://img.shields.io/crates/l/to-values.svg)](LICENSE-APACHE)
 
 `to-values` flattens Rust values into ordered `f32` feature vectors. It is a
