@@ -1,0 +1,40 @@
+[workspace]
+members = [".", "to-values-derive"]
+resolver = "3"
+
+[package]
+name = "to-values"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Flatten values into ordered f32 feature vectors."
+readme = "README.md"
+documentation = "https://docs.rs/to-values"
+license = "MIT OR Apache-2.0"
+keywords = ["machine-learning", "neural-network", "features", "vector"]
+categories = ["algorithms", "science"]
+include = [
+    "src/**/*",
+    "tests/**/*",
+    "CHANGELOG.md",
+    "PUBLISHING.md",
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "README.md",
+]
+
+[features]
+default = ["std", "derive"]
+
+## Enables the standard library. Disable default features for `no_std + alloc`.
+std = []
+
+## Re-exports the `ToInputVector` derive macro.
+derive = ["dep:to-values-derive"]
+
+[dependencies]
+to-values-derive = { version = "=0.1.0", path = "to-values-derive", optional = true }
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]

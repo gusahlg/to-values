@@ -1,0 +1,21 @@
+[package]
+name = "to-values-derive"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Derive macro for the to-values crate."
+readme = "README.md"
+documentation = "https://docs.rs/to-values-derive"
+license = "MIT"
+keywords = ["machine-learning", "neural-network", "features", "derive"]
+categories = ["development-tools", "development-tools::procedural-macro-helpers"]
+include = ["src/**/*", "LICENSE-MIT", "README.md"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro-crate = "3.2"
+proc-macro2 = "1.0"
+quote = "1.0"
+syn = { version = "2.0", features = ["derive", "parsing", "printing"] }
